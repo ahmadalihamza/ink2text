@@ -1,0 +1,10 @@
+height: 64
+width: 256
+filters: [32, 64, 128]
+units: 128
+projection: 128
+recurrent_layers: 2
+batch_size: 32
+epochs: 30
+samples_per_split: null
+augment: true

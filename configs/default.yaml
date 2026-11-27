@@ -1,0 +1,14 @@
+height: 32
+width: 128
+filters: [8, 16, 32]
+units: 24
+projection: 32
+recurrent_layers: 1
+batch_size: 16
+epochs: 2
+samples_per_split: 96
+learning_rate: 0.001
+patience: 5
+dropout: 0.3
+seed: 342
+augment: false

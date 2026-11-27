@@ -1,0 +1,788 @@
+{
+  "model": "cnn_bilstm_dropout",
+  "dataset": "synthetic",
+  "profile": "development",
+  "run": "842836e07538",
+  "checkpoint": "model-842836e07538.keras",
+  "parameter_count": 62475,
+  "model_bytes": 835496,
+  "training_seconds": 202.26508610000008,
+  "training_loss": 1.57989501953125,
+  "validation_loss": 6.341624736785889,
+  "samples": 360,
+  "exact_matches": 172,
+  "accuracy": 0.4777777777777778,
+  "cer": 0.1745042492917847,
+  "wer": 0.5222222222222223,
+  "substitutions": 201,
+  "insertions": 46,
+  "deletions": 61,
+  "precision": 0.8588571428571429,
+  "recall": 0.851558073654391,
+  "f1": 0.8551920341394025,
+  "per_character": {
+    "a": {
+      "precision": 0.926829268292683,
+      "recall": 0.9440993788819876,
+      "f1": 0.9353846153846155,
+      "support": 161
+    },
+    "b": {
+      "precision": 0.9215686274509803,
+      "recall": 0.94,
+      "f1": 0.9306930693069307,
+      "support": 50
+    },
+    "c": {
+      "precision": 0.972972972972973,
+      "recall": 0.9230769230769231,
+      "f1": 0.9473684210526315,
+      "support": 78
+    },
+    "d": {
+      "precision": 0.92,
+      "recall": 0.9583333333333334,
+      "f1": 0.9387755102040817,
+      "support": 48
+    },
+    "e": {
+      "precision": 0.7905982905982906,
+      "recall": 1.0,
+      "f1": 0.883054892601432,
+      "support": 185
+    },
+    "f": {
+      "precision": 0.6666666666666666,
+      "recall": 0.06896551724137931,
+      "f1": 0.125,
+      "support": 29
+    },
+    "g": {
+      "precision": 0.9591836734693877,
+      "recall": 1.0,
+      "f1": 0.9791666666666666,
+      "support": 47
+    },
+    "h": {
+      "precision": 0.9302325581395349,
+      "recall": 0.7407407407407407,
+      "f1": 0.8247422680412371,
+      "support": 54
+    },
+    "i": {
+      "precision": 0.9532710280373832,
+      "recall": 1.0,
+      "f1": 0.9760765550239235,
+      "support": 102
+    },
+    "j": {
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6666666666666665,
+      "support": 10
+    },
+    "k": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1": 0.9166666666666666,
+      "support": 24
+    },
+    "l": {
+      "precision": 0.8699186991869918,
+      "recall": 0.8699186991869918,
+      "f1": 0.8699186991869918,
+      "support": 123
+    },
+    "m": {
+      "precision": 0.8125,
+      "recall": 0.5909090909090909,
+      "f1": 0.6842105263157896,
+      "support": 44
+    },
+    "n": {
+      "precision": 0.746031746031746,
+      "recall": 0.9494949494949495,
+      "f1": 0.8355555555555556,
+      "support": 99
+    },
+    "o": {
+      "precision": 1.0,
+      "recall": 0.9349593495934959,
+      "f1": 0.9663865546218486,
+      "support": 123
+    },
+    "p": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 70
+    },
+    "q": {
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "f1": 0.6153846153846153,
+      "support": 9
+    },
+    "r": {
+      "precision": 0.9557522123893806,
+      "recall": 0.7397260273972602,
+      "f1": 0.833976833976834,
+      "support": 146
+    },
+    "s": {
+      "precision": 0.8636363636363636,
+      "recall": 0.6263736263736264,
+      "f1": 0.7261146496815287,
+      "support": 91
+    },
+    "t": {
+      "precision": 0.7412587412587412,
+      "recall": 0.9814814814814815,
+      "f1": 0.8446215139442232,
+      "support": 108
+    },
+    "u": {
+      "precision": 0.5,
+      "recall": 0.7843137254901961,
+      "f1": 0.6106870229007634,
+      "support": 51
+    },
+    "v": {
+      "precision": 0.75,
+      "recall": 0.4090909090909091,
+      "f1": 0.5294117647058824,
+      "support": 22
+    },
+    "w": {
+      "precision": 0.6666666666666666,
+      "recall": 0.47368421052631576,
+      "f1": 0.5538461538461538,
+      "support": 38
+    },
+    "x": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 8
+    },
+    "y": {
+      "precision": 0.8333333333333334,
+      "recall": 0.45454545454545453,
+      "f1": 0.5882352941176471,
+      "support": 33
+    },
+    "z": {
+      "precision": 0.875,
+      "recall": 0.5833333333333334,
+      "f1": 0.7000000000000001,
+      "support": 12
+    }
+  },
+  "confusion": [
+    {
+      "reference": "e",
+      "prediction": "e",
+      "count": 185
+    },
+    {
+      "reference": "a",
+      "prediction": "a",
+      "count": 152
+    },
+    {
+      "reference": "o",
+      "prediction": "o",
+      "count": 115
+    },
+    {
+      "reference": "r",
+      "prediction": "r",
+      "count": 108
+    },
+    {
+      "reference": "l",
+      "prediction": "l",
+      "count": 107
+    },
+    {
+      "reference": "t",
+      "prediction": "t",
+      "count": 106
+    },
+    {
+      "reference": "i",
+      "prediction": "i",
+      "count": 102
+    },
+    {
+      "reference": "n",
+      "prediction": "n",
+      "count": 94
+    },
+    {
+      "reference": "c",
+      "prediction": "c",
+      "count": 72
+    },
+    {
+      "reference": "p",
+      "prediction": "p",
+      "count": 70
+    },
+    {
+      "reference": "s",
+      "prediction": "s",
+      "count": 57
+    },
+    {
+      "reference": "b",
+      "prediction": "b",
+      "count": 47
+    },
+    {
+      "reference": "g",
+      "prediction": "g",
+      "count": 47
+    },
+    {
+      "reference": "d",
+      "prediction": "d",
+      "count": 46
+    },
+    {
+      "reference": "u",
+      "prediction": "u",
+      "count": 40
+    },
+    {
+      "reference": "h",
+      "prediction": "h",
+      "count": 40
+    },
+    {
+      "reference": "s",
+      "prediction": "e",
+      "count": 33
+    },
+    {
+      "reference": "m",
+      "prediction": "m",
+      "count": 26
+    },
+    {
+      "reference": "k",
+      "prediction": "k",
+      "count": 22
+    },
+    {
+      "reference": "f",
+      "prediction": "t",
+      "count": 20
+    },
+    {
+      "reference": "r",
+      "prediction": null,
+      "count": 19
+    },
+    {
+      "reference": "w",
+      "prediction": "w",
+      "count": 18
+    },
+    {
+      "reference": "m",
+      "prediction": "n",
+      "count": 15
+    },
+    {
+      "reference": "y",
+      "prediction": "y",
+      "count": 15
+    },
+    {
+      "reference": "w",
+      "prediction": "u",
+      "count": 15
+    },
+    {
+      "reference": "r",
+      "prediction": "n",
+      "count": 10
+    },
+    {
+      "reference": "v",
+      "prediction": "v",
+      "count": 9
+    },
+    {
+      "reference": "y",
+      "prediction": "u",
+      "count": 9
+    },
+    {
+      "reference": null,
+      "prediction": "l",
+      "count": 7
+    },
+    {
+      "reference": "f",
+      "prediction": null,
+      "count": 7
+    },
+    {
+      "reference": "v",
+      "prediction": "u",
+      "count": 7
+    },
+    {
+      "reference": "z",
+      "prediction": "z",
+      "count": 7
+    },
+    {
+      "reference": "u",
+      "prediction": null,
+      "count": 6
+    },
+    {
+      "reference": null,
+      "prediction": "e",
+      "count": 6
+    },
+    {
+      "reference": null,
+      "prediction": "s",
+      "count": 6
+    },
+    {
+      "reference": null,
+      "prediction": "u",
+      "count": 6
+    },
+    {
+      "reference": "j",
+      "prediction": "j",
+      "count": 6
+    },
+    {
+      "reference": "x",
+      "prediction": "x",
+      "count": 6
+    },
+    {
+      "reference": "a",
+      "prediction": "e",
+      "count": 5
+    },
+    {
+      "reference": "y",
+      "prediction": null,
+      "count": 5
+    },
+    {
+      "reference": "l",
+      "prediction": null,
+      "count": 4
+    },
+    {
+      "reference": "a",
+      "prediction": null,
+      "count": 4
+    },
+    {
+      "reference": "w",
+      "prediction": "l",
+      "count": 4
+    },
+    {
+      "reference": "j",
+      "prediction": "i",
+      "count": 4
+    },
+    {
+      "reference": "h",
+      "prediction": "t",
+      "count": 4
+    },
+    {
+      "reference": "q",
+      "prediction": "q",
+      "count": 4
+    },
+    {
+      "reference": "o",
+      "prediction": null,
+      "count": 4
+    },
+    {
+      "reference": "v",
+      "prediction": "w",
+      "count": 4
+    },
+    {
+      "reference": null,
+      "prediction": "r",
+      "count": 3
+    },
+    {
+      "reference": "y",
+      "prediction": "n",
+      "count": 3
+    },
+    {
+      "reference": "c",
+      "prediction": null,
+      "count": 3
+    },
+    {
+      "reference": "l",
+      "prediction": "t",
+      "count": 3
+    },
+    {
+      "reference": "r",
+      "prediction": "t",
+      "count": 3
+    },
+    {
+      "reference": "l",
+      "prediction": "w",
+      "count": 3
+    },
+    {
+      "reference": null,
+      "prediction": "a",
+      "count": 3
+    },
+    {
+      "reference": "h",
+      "prediction": "l",
+      "count": 3
+    },
+    {
+      "reference": "n",
+      "prediction": "m",
+      "count": 3
+    },
+    {
+      "reference": "z",
+      "prediction": "a",
+      "count": 3
+    },
+    {
+      "reference": "h",
+      "prediction": null,
+      "count": 3
+    },
+    {
+      "reference": "h",
+      "prediction": "b",
+      "count": 2
+    },
+    {
+      "reference": "l",
+      "prediction": "d",
+      "count": 2
+    },
+    {
+      "reference": "f",
+      "prediction": "f",
+      "count": 2
+    },
+    {
+      "reference": null,
+      "prediction": "t",
+      "count": 2
+    },
+    {
+      "reference": "u",
+      "prediction": "t",
+      "count": 2
+    },
+    {
+      "reference": null,
+      "prediction": "j",
+      "count": 2
+    },
+    {
+      "reference": null,
+      "prediction": "v",
+      "count": 2
+    },
+    {
+      "reference": "u",
+      "prediction": "w",
+      "count": 2
+    },
+    {
+      "reference": "r",
+      "prediction": "b",
+      "count": 2
+    },
+    {
+      "reference": null,
+      "prediction": "n",
+      "count": 2
+    },
+    {
+      "reference": null,
+      "prediction": "m",
+      "count": 2
+    },
+    {
+      "reference": "c",
+      "prediction": "a",
+      "count": 2
+    },
+    {
+      "reference": "t",
+      "prediction": "k",
+      "count": 1
+    },
+    {
+      "reference": "d",
+      "prediction": null,
+      "count": 1
+    },
+    {
+      "reference": "r",
+      "prediction": "a",
+      "count": 1
+    },
+    {
+      "reference": "l",
+      "prediction": "k",
+      "count": 1
+    },
+    {
+      "reference": null,
+      "prediction": "h",
+      "count": 1
+    },
+    {
+      "reference": null,
+      "prediction": "i",
+      "count": 1
+    },
+    {
+      "reference": "h",
+      "prediction": "y",
+      "count": 1
+    },
+    {
+      "reference": "m",
+      "prediction": "r",
+      "count": 1
+    },
+    {
+      "reference": "t",
+      "prediction": "h",
+      "count": 1
+    },
+    {
+      "reference": "b",
+      "prediction": "t",
+      "count": 1
+    },
+    {
+      "reference": "n",
+      "prediction": null,
+      "count": 1
+    },
+    {
+      "reference": "r",
+      "prediction": "m",
+      "count": 1
+    },
+    {
+      "reference": "m",
+      "prediction": null,
+      "count": 1
+    },
+    {
+      "reference": "r",
+      "prediction": "h",
+      "count": 1
+    },
+    {
+      "reference": "n",
+      "prediction": "r",
+      "count": 1
+    },
+    {
+      "reference": "o",
+      "prediction": "u",
+      "count": 1
+    },
+    {
+      "reference": "q",
+      "prediction": "a",
+      "count": 1
+    },
+    {
+      "reference": "z",
+      "prediction": null,
+      "count": 1
+    },
+    {
+      "reference": "d",
+      "prediction": "c",
+      "count": 1
+    },
+    {
+      "reference": "q",
+      "prediction": "d",
+      "count": 1
+    },
+    {
+      "reference": "y",
+      "prediction": "l",
+      "count": 1
+    },
+    {
+      "reference": "b",
+      "prediction": "u",
+      "count": 1
+    },
+    {
+      "reference": "u",
+      "prediction": "s",
+      "count": 1
+    },
+    {
+      "reference": null,
+      "prediction": "d",
+      "count": 1
+    },
+    {
+      "reference": "q",
+      "prediction": "t",
+      "count": 1
+    },
+    {
+      "reference": "r",
+      "prediction": "e",
+      "count": 1
+    },
+    {
+      "reference": "m",
+      "prediction": "e",
+      "count": 1
+    },
+    {
+      "reference": "c",
+      "prediction": "e",
+      "count": 1
+    },
+    {
+      "reference": null,
+      "prediction": "c",
+      "count": 1
+    },
+    {
+      "reference": "o",
+      "prediction": "e",
+      "count": 1
+    },
+    {
+      "reference": "q",
+      "prediction": "e",
+      "count": 1
+    },
+    {
+      "reference": "l",
+      "prediction": "n",
+      "count": 1
+    },
+    {
+      "reference": "l",
+      "prediction": "f",
+      "count": 1
+    },
+    {
+      "reference": "k",
+      "prediction": "t",
+      "count": 1
+    },
+    {
+      "reference": "o",
+      "prediction": "s",
+      "count": 1
+    },
+    {
+      "reference": "o",
+      "prediction": "a",
+      "count": 1
+    },
+    {
+      "reference": "h",
+      "prediction": "n",
+      "count": 1
+    },
+    {
+      "reference": "z",
+      "prediction": "s",
+      "count": 1
+    },
+    {
+      "reference": null,
+      "prediction": "y",
+      "count": 1
+    },
+    {
+      "reference": "x",
+      "prediction": null,
+      "count": 1
+    },
+    {
+      "reference": "v",
+      "prediction": "y",
+      "count": 1
+    },
+    {
+      "reference": "v",
+      "prediction": "a",
+      "count": 1
+    },
+    {
+      "reference": "l",
+      "prediction": "v",
+      "count": 1
+    },
+    {
+      "reference": "s",
+      "prediction": "g",
+      "count": 1
+    },
+    {
+      "reference": "k",
+      "prediction": "u",
+      "count": 1
+    },
+    {
+      "reference": "w",
+      "prediction": null,
+      "count": 1
+    },
+    {
+      "reference": "x",
+      "prediction": "z",
+      "count": 1
+    },
+    {
+      "reference": "q",
+      "prediction": "g",
+      "count": 1
+    },
+    {
+      "reference": "b",
+      "prediction": "l",
+      "count": 1
+    }
+  ],
+  "mean_latency_ms": 9.783254444451156,
+  "median_latency_ms": 8.792050000010931,
+  "dataset_signature": "10aa3a7f3d1515cc0aebba12e12cce590c3e2cead0645073eff2c98ca51c3fba",
+  "test_signature": "73cc09342c48f8556726fd1608b5803ab02ef471677cd9252e58167e606209fb",
+  "writers": 1
+}

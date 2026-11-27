@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*
+checkpoints/*
+experiments/private/
+artifacts/.qa/
+artifacts/*.docx
+artifacts/*.pdf
+artifacts/*.pptx
+.ink2text-qa/
+*.log
+.env
+.streamlit/secrets.toml
+scripts/build_report.py
+scripts/build_slides.mjs

@@ -1,0 +1,9 @@
+height: 48
+width: 192
+filters: [16, 32, 64]
+units: 64
+projection: 64
+batch_size: 32
+epochs: 8
+samples_per_split: 3000
+augment: true

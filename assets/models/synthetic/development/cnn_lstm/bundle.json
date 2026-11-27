@@ -1,0 +1,60 @@
+{
+  "model": "cnn_lstm",
+  "profile": "development",
+  "dataset": "synthetic",
+  "dataset_signature": "10aa3a7f3d1515cc0aebba12e12cce590c3e2cead0645073eff2c98ca51c3fba",
+  "config": {
+    "height": 32,
+    "width": 128,
+    "filters": [
+      12,
+      24,
+      48
+    ],
+    "units": 48,
+    "projection": 48,
+    "recurrent_layers": 1,
+    "batch_size": 32,
+    "epochs": 12,
+    "samples_per_split": null,
+    "learning_rate": 0.001,
+    "patience": 5,
+    "dropout": 0.3,
+    "seed": 342,
+    "augment": true
+  },
+  "vocabulary": "abcdefghijklmnopqrstuvwxyz",
+  "run": "23baf13f52a9",
+  "selected_counts": {
+    "train": 2160,
+    "validation": 360,
+    "test": 360
+  },
+  "history": "history-23baf13f52a9.json",
+  "architecture": "architecture-23baf13f52a9.txt",
+  "device": "CPU",
+  "parameter_count": 42555,
+  "time_steps": 32,
+  "batch_size": 16,
+  "ctc_excluded": {
+    "train": {
+      "unknown_character": 0,
+      "too_long": 0
+    },
+    "validation": {
+      "unknown_character": 0,
+      "too_long": 0
+    }
+  },
+  "ctc_samples": {
+    "train": 2160,
+    "validation": 360
+  },
+  "best_epoch": 12,
+  "epochs_completed": 12,
+  "training_loss": 3.9779255390167236,
+  "validation_loss": 8.985517501831055,
+  "checkpoint": "model-23baf13f52a9.keras",
+  "training_seconds": 158.7933878,
+  "model_bytes": 583435
+}

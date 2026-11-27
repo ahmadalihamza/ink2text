@@ -1,0 +1,47 @@
+{
+  "dataset": "synthetic",
+  "model": "cnn_bilstm",
+  "checkpoint": "model-01cf6e9676da.keras",
+  "examples": [
+    {
+      "id": "gochihand-00-0000",
+      "writer": "gochihand",
+      "reference": "about",
+      "prediction": "about",
+      "exact": "True",
+      "image": "about.png"
+    },
+    {
+      "id": "gochihand-00-0004",
+      "writer": "gochihand",
+      "reference": "angle",
+      "prediction": "angle",
+      "exact": "True",
+      "image": "angle.png"
+    },
+    {
+      "id": "gochihand-00-0005",
+      "writer": "gochihand",
+      "reference": "apple",
+      "prediction": "apple",
+      "exact": "True",
+      "image": "apple.png"
+    },
+    {
+      "id": "gochihand-00-0001",
+      "writer": "gochihand",
+      "reference": "above",
+      "prediction": "abowe",
+      "exact": "False",
+      "image": "above.png"
+    },
+    {
+      "id": "gochihand-00-0002",
+      "writer": "gochihand",
+      "reference": "after",
+      "prediction": "atter",
+      "exact": "False",
+      "image": "after.png"
+    }
+  ]
+}

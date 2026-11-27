@@ -1,0 +1,48 @@
+{
+  "model": "baseline",
+  "profile": "development",
+  "dataset": "synthetic",
+  "dataset_signature": "10aa3a7f3d1515cc0aebba12e12cce590c3e2cead0645073eff2c98ca51c3fba",
+  "config": {
+    "height": 32,
+    "width": 128,
+    "filters": [
+      12,
+      24,
+      48
+    ],
+    "units": 48,
+    "projection": 48,
+    "recurrent_layers": 1,
+    "batch_size": 32,
+    "epochs": 12,
+    "samples_per_split": null,
+    "learning_rate": 0.001,
+    "patience": 5,
+    "dropout": 0.3,
+    "seed": 342,
+    "augment": true
+  },
+  "vocabulary": "abcdefghijklmnopqrstuvwxyz",
+  "run": "06da9ec072d6",
+  "selected_counts": {
+    "train": 2160,
+    "validation": 360,
+    "test": 360
+  },
+  "isolated_glyphs": 2184,
+  "unrenderable_characters": [],
+  "fonts": [
+    "architectsdaughter",
+    "handlee",
+    "indieflower",
+    "kalam",
+    "nanumpenscript",
+    "patrickhand"
+  ],
+  "parameter_count": 8450,
+  "device": "CPU",
+  "checkpoint": "model-06da9ec072d6.joblib",
+  "training_seconds": 17.57963380000001,
+  "model_bytes": 68419
+}
